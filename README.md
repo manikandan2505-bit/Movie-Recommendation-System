@@ -78,12 +78,13 @@ Cosine Similarity
 Recommendation Engine
         ↓
 Streamlit Web Application
+```
 
 ## 🌐 Live Application
 
 Try the deployed application here:
 
-**[Launch Movie Recommendation System]https://movie-recommendation-system-mk25.streamlit.app/**
+**[Launch Movie Recommendation System](https://movie-recommendation-system-mk25.streamlit.app/)**
 
 ## 📸 Application Screenshots
 
