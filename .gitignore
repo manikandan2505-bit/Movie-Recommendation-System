@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables / API keys
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# PyCharm
+.idea/
+
+# Large generated similarity matrix
+exports/similarity.pkl
+
+# Backup model files
+exports/similarity_backup.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Raw and processed datasets
+data/raw/
+data/processed/
