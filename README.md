@@ -78,3 +78,27 @@ Cosine Similarity
 Recommendation Engine
         ↓
 Streamlit Web Application
+
+## 🌐 Live Application
+
+Try the deployed application here:
+
+**[Launch Movie Recommendation System](https://movie-recommendation-system-mk25.streamlit.app/)**
+
+## 📸 Application Screenshots
+
+### 🎯 Movie Recommender
+
+![Movie Recommender](screenshots/movie_recommender.png)
+
+### ⭐ Top Rated Movies
+
+![Top Rated Movies](screenshots/top_rated_movies.png)
+
+### 📊 Dataset Insights
+
+![Dataset Insights](screenshots/dataset_insights.png)
+
+### ℹ️ About Project
+
+![About Project](screenshots/about_project.png)
